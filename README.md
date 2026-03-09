@@ -32,3 +32,5 @@ The Biting-System is designed to facilitate real-time online auctions, connectin
 ## Tech Stack
 - **Backend:** Java, Spring Boot, Spring Data JPA, WebSockets (for real-time capabilities).
 - **Frontend:** React.js, Node.js (for toolchain), WebSocket hooks.
+
+  AI USED - Claude ai,antigravity,Chatgpt
