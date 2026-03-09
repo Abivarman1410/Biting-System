@@ -1,0 +1,39 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build/Dist
+build/
+dist/
+target/
+out/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Java / Maven
+*.class
+*.jar
+*.war
+*.ear
+/target/
+.mtj.tmp/
+
+# Logs
+logs
+*.log

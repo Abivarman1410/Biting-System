@@ -1,0 +1,29 @@
+﻿npm.cmd : npm error 
+Missing script: "build"
+At line:1 char:1
++ npm.cmd run build 
+2>&1 | Out-File 
+-Encoding utf8 
+build_errors.txt
++ 
+~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (npm error Mis   
+ sing script: "buil    
+d":String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+npm error
+npm error To see a 
+list of scripts, run:
+npm error   npm run
+npm error A complete 
+log of this run can be 
+found in: C:\Users\abiv
+a\AppData\Local\npm-cac
+he\_logs\2026-03-01T09_
+17_23_923Z-debug-0.log
